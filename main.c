@@ -15,9 +15,11 @@ int main(int argc, char *argv[])
         hilfeStellung();
         return -1;
     }
-    for (int i = 0; i < argc; i++)
+    fprintf(stdout, "Programmname: %s\n",argv[0]);
+
+    for (int i = 1; i < argc; i++)
     {
-        fprintf(stdout, "%s\n",argv[i]);
+        fprintf(stdout, "Parameter: %s\n",argv[i]);
     }
     return 0;
 }
